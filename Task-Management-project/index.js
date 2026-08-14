@@ -4,10 +4,9 @@ import chalk from "chalk";
 
 dotenv.config();
 
-
 const PORT = process.env.PORT || 9090;
 
-app.get("/",(req,res)=>{
+app.get("/", (req, res) => {
     res.send("Welcome")
 
 })
